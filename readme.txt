@@ -1,1 +1,2 @@
-git pull requset
+git pull request
+this feature denmostarate 
